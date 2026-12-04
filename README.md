@@ -32,6 +32,8 @@ Awesome List of Web Bluetooth Libraries, Demos and Resources
 * [Croissant Ride](https://croissantride.com) - Minimal open-source indoor cycling app: controls FTMS smart trainers and heart-rate straps over Web Bluetooth ([source](https://github.com/Arthurpfz/croissant-ride))
 * [VeloWorkout](https://veloworkout.com/) - Structured indoor cycling training plans, ERG workouts and power analytics; connects to smart trainers over Web Bluetooth (FTMS)
 * [PedalCraft](https://pedalcraft.online/ride/) - Indoor cycling app with virtual shifting: connects smart trainers and Zwift Click, Play and Ride controllers over Web Bluetooth (free rides up to 30 minutes, paid Pro version)
+* [VO2trainer](https://vo2trainer.com) - Heart-rate-driven interval workouts for FTMS Bluetooth treadmills and outdoor GPS audio guidance in the browser; free tier with optional membership.
+
 
 ## Tutorials / Blog posts
 
